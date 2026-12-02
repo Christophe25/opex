@@ -234,7 +234,7 @@ export const bonusPodcasts = [
     "audioUrl": "/audio/bonus-qrqc.mp3",
     "description": "Découvrez le processus du QRQC : de la détection de l'anomalie jusqu'à la résolution et la standardisation, pour une maîtrise de la qualité en temps réel.",
     "duration": "17 min",
-    "date": new Date().toISOString(),
+    "date": "2026-03-21T12:00:00.000Z",
     "image": "/infographics/bonus_qrqc.png",
     "link": "https://podcast.ausha.co/excellence-operationnelle/qrqc",
     "keywords": ["qrqc", "qualité", "réactivité", "résolution"]
@@ -246,7 +246,7 @@ export const bonusPodcasts = [
     "audioUrl": "/audio/bonus-8d.mp3",
     "description": "La résolution de problèmes complexe en 8 étapes structurées : constituer l'équipe, décrire le problème, définir la cause racine et prévenir la récurrence.",
     "duration": "20 min",
-    "date": new Date().toISOString(),
+    "date": "2026-03-21T12:00:00.000Z",
     "image": "/infographics/bonus_8d.png",
     "link": "https://podcast.ausha.co/excellence-operationnelle/8d",
     "keywords": ["8D", "résolution de problème", "cause racine", "qualité"]
@@ -258,7 +258,7 @@ export const bonusPodcasts = [
     "audioUrl": "/audio/bonus-pdca.mp3",
     "description": "Le cycle d'amélioration continue par excellence : Planifier (Plan), Faire (Do), Vérifier (Check) et Agir (Act).",
     "duration": "20 min",
-    "date": new Date().toISOString(),
+    "date": "2026-03-21T12:00:00.000Z",
     "image": "/infographics/bonus_pdca.png",
     "link": "https://podcast.ausha.co/excellence-operationnelle/pdca",
     "keywords": ["pdca", "deming", "amélioration continue", "processus"]
@@ -270,7 +270,7 @@ export const bonusPodcasts = [
     "audioUrl": "/audio/bonus-amdec.mp3",
     "description": "L'Analyse des Modes de Défaillance, de leurs Effets et de leur Criticité. L'outil préventif incontournable pour anticiper les risques avant qu'ils ne surviennent.",
     "duration": "12 min",
-    "date": new Date().toISOString(),
+    "date": "2026-03-21T12:00:00.000Z",
     "image": "/infographics/bonus_amdec.png",
     "link": "https://podcast.ausha.co/excellence-operationnelle/amdec",
     "keywords": ["amdec", "fmea", "prévention", "risques"]
